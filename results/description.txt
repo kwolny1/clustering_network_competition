@@ -1,0 +1,8 @@
+Wojciech Kutak,Krzysztof Wolny
+
+D1-K=2.csv,0.0083
+D1-UNC.csv,0.0062
+D2-K=7.csv,0.0085
+D2-UNC.csv,0.0096
+D3-K=12.csv,0.0811
+D3-UNC.csv,0.0057
